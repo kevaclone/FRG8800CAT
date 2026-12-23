@@ -1,0 +1,214 @@
+Frequency_kHz,Mode,Group,Callsign,Location,Description
+1836.6,USB,Amateur,WSPR,Worldwide,"Beacons. Dial frequency, WIA band plan 2026"
+1840,USB,Amateur,FT8,Worldwide,Digital. WIA band plan 2026
+1870,AM,Amateur,AM voice,Australia,160 m AM activity. WIA band plan 2026
+3568.6,USB,Amateur,WSPR,Worldwide,"Beacons. Dial frequency, WIA band plan 2026"
+3573,USB,Amateur,FT8,Worldwide,Digital. WIA band plan 2026
+7047.5,USB,Amateur,FT4,Worldwide,Digital. WIA band plan 2026
+7074,USB,Amateur,FT8,Worldwide,Digital. WIA band plan 2026
+10136,USB,Amateur,FT8,Worldwide,Digital. WIA band plan 2026
+10138.6,USB,Amateur,WSPR,Worldwide,"Beacons. Dial frequency, WIA band plan 2026"
+10140,USB,Amateur,FT4,Worldwide,Digital. WIA band plan 2026
+14074,USB,Amateur,FT8,Worldwide,Digital. WIA band plan 2026
+14080,USB,Amateur,FT4,Worldwide,Digital. WIA band plan 2026
+14300,USB,Amateur,Pacific Seafarers Net,Pacific,0300 UTC (Noonsite list)
+14315,USB,Amateur,Tony's Net,NZ / Australia,2100 UTC (Noonsite list)
+18100,USB,Amateur,FT8,Worldwide,Digital. WIA band plan 2026
+18104,USB,Amateur,FT4,Worldwide,Digital. WIA band plan 2026
+21074,USB,Amateur,FT8,Worldwide,Digital. WIA band plan 2026
+21140,USB,Amateur,FT4,Worldwide,Digital. WIA band plan 2026
+24915,USB,Amateur,FT8,Worldwide,Digital. WIA band plan 2026
+24919,USB,Amateur,FT4,Worldwide,Digital. WIA band plan 2026
+28074,USB,Amateur,FT8,Worldwide,Digital. WIA band plan 2026
+28180,USB,Amateur,FT4,Worldwide,Digital. WIA band plan 2026
+2863,USB,Aviation VOLMET and Ops,VOLMET Tokyo,Japan,"Aviation weather [hobby listing, verify]"
+3007,USB,Aviation VOLMET and Ops,Air New Zealand,New Zealand,"Company operations [hobby listing, verify]"
+6637,USB,Aviation VOLMET and Ops,Air New Zealand,New Zealand,"Company operations [hobby listing, verify]"
+6676,USB,Aviation VOLMET and Ops,VOLMET Brisbane,Australia,Aviation weather. Tecsun guide 2026
+6679,USB,Aviation VOLMET and Ops,VOLMET Pacific,Auckland / Honolulu,"Aviation weather [hobby listing, verify]"
+8828,USB,Aviation VOLMET and Ops,VOLMET Pacific,Auckland / Honolulu,"Aviation weather [hobby listing, verify]"
+8855,USB,Aviation VOLMET and Ops,Jetstar,Melbourne,"Airline dispatch [hobby listing, verify]"
+10072,USB,Aviation VOLMET and Ops,Air New Zealand,New Zealand,"Company operations [hobby listing, verify]"
+13282,USB,Aviation VOLMET and Ops,VOLMET Pacific,Auckland / Honolulu,"Aviation weather [hobby listing, verify]"
+13333,USB,Aviation VOLMET and Ops,Air New Zealand,New Zealand,"Company operations [hobby listing, verify]"
+17940,USB,Aviation VOLMET and Ops,Air New Zealand,New Zealand,"Company operations [hobby listing, verify]"
+2310,AM,Broadcast,Shortwave Australia,Victoria,Low power. BDXC July 2025
+2325,AM,Broadcast,Radio 567,Wee Waa NSW,Low power. BDXC July 2025
+2355,AM,Broadcast,4TRP,Townsville QLD,Low power. BDXC July 2025
+3945,AM,Broadcast,Radio Vanuatu,"Efate, Vanuatu",One frequency at a time. BDXC July 2025
+4835,AM,Broadcast,Shortwave Australia,Victoria,Low power. BDXC July 2025
+4970,AM,Broadcast,Radio 567,Wee Waa NSW,Low power. BDXC July 2025
+5020,AM,Broadcast,SIBC,"Honiara, Solomon Islands",1900-1200 UTC. BDXC July 2025
+5045,AM,Broadcast,Bay Islands Radio,Russell Island QLD,Loose schedule. BDXC July 2025
+7260,AM,Broadcast,Radio Vanuatu,"Efate, Vanuatu",One frequency at a time. BDXC July 2025
+7425,AM,Broadcast,RNZ Pacific,New Zealand,"Seasonal schedule, BDXC guide July 2025"
+7440,AM,Broadcast,RNZ Pacific,New Zealand,"Seasonal schedule, BDXC guide July 2025"
+9700,AM,Broadcast,RNZ Pacific,New Zealand,"Seasonal schedule, BDXC guide July 2025"
+9930,AM,Broadcast,Hope Radio,Palau,Part-time. BDXC July 2025
+9960,AM,Broadcast,Radio Vanuatu,"Efate, Vanuatu",One frequency at a time. BDXC July 2025
+9965,AM,Broadcast,Hope Radio,Palau,Part-time. BDXC July 2025
+11725,AM,Broadcast,RNZ Pacific,New Zealand,"Seasonal schedule, BDXC guide July 2025"
+15680,AM,Broadcast,Hope Radio,Palau,Part-time. BDXC July 2025
+15720,AM,Broadcast,RNZ Pacific,New Zealand,"Seasonal schedule, BDXC guide July 2025"
+17675,AM,Broadcast,RNZ Pacific,New Zealand,"Seasonal schedule, BDXC guide July 2025"
+3175,USB,Civil and Outback,VMD-750 Austravel,Australia,Travellers network. Tecsun guide 2026
+3760,USB,Civil and Outback,AXD-888,Australia,HF Touring Club. Tecsun guide 2026
+3885,USB,Civil and Outback,AXD-888,Australia,HF Touring Club. Tecsun guide 2026
+3890.5,USB,Civil and Outback,VKE-237,Australia,Outback safety network. Tecsun guide 2026
+3995,USB,Civil and Outback,VKS-737 Ch5,"Australia (QLD bases Cairns, Charters Towers, Charleville, Mt Isa)",4WD network shorter range
+5105,USB,Civil and Outback,AXD-888,Australia,HF Touring Club. Tecsun guide 2026
+5127,USB,Civil and Outback,VMD-750 Austravel,Australia,Travellers network. Tecsun guide 2026
+5135,USB,Civil and Outback,VKE-237,Australia,Outback safety network. Tecsun guide 2026
+5264,USB,Civil and Outback,AXD-888,Australia,HF Touring Club. Tecsun guide 2026
+5270,USB,Civil and Outback,VMD-750 Austravel,Australia,Travellers network. Tecsun guide 2026
+5455,USB,Civil and Outback,VKS-737 Ch1,"Australia (QLD bases Cairns, Charters Towers, Charleville, Mt Isa)",4WD network secondary sked
+6790,USB,Civil and Outback,VKE-237,Australia,Outback safety network. Tecsun guide 2026
+6793,USB,Civil and Outback,VMD-750 Austravel,Australia,Travellers network. Tecsun guide 2026
+6796,USB,Civil and Outback,VKS-737 Ch6,"Australia (QLD bases Cairns, Charters Towers, Charleville, Mt Isa)",4WD network medium range
+6820,USB,Civil and Outback,AXD-888,Australia,HF Touring Club. Tecsun guide 2026
+6910,USB,Civil and Outback,AXD-888,Australia,HF Touring Club. Tecsun guide 2026
+7652,USB,Civil and Outback,VMD-750 Austravel,Australia,Travellers network. Tecsun guide 2026
+7899,USB,Civil and Outback,VKE-237,Australia,Outback safety network. Tecsun guide 2026
+8022,USB,Civil and Outback,VKS-737 Ch2,"Australia (QLD bases Cairns, Charters Towers, Charleville, Mt Isa)",4WD network primary sked
+8043,USB,Civil and Outback,AXD-888,Australia,HF Touring Club. Tecsun guide 2026
+9323,USB,Civil and Outback,VMD-750 Austravel,Australia,Travellers network. Tecsun guide 2026
+9985,USB,Civil and Outback,VKE-237,Australia,Outback safety network. Tecsun guide 2026
+10180,USB,Civil and Outback,VKS-737 Ch7,"Australia (QLD bases Cairns, Charters Towers, Charleville, Mt Isa)",4WD network
+10203,USB,Civil and Outback,VMD-750 Austravel,Australia,Travellers network. Tecsun guide 2026
+11407,USB,Civil and Outback,AXD-888,Australia,HF Touring Club. Tecsun guide 2026
+11487,USB,Civil and Outback,VKE-237,Australia,Outback safety network. Tecsun guide 2026
+11612,USB,Civil and Outback,VKS-737 Ch3,"Australia (QLD bases Cairns, Charters Towers, Charleville, Mt Isa)",4WD network
+12197,USB,Civil and Outback,VKE-237,Australia,Outback safety network. Tecsun guide 2026
+13910,USB,Civil and Outback,VMD-750 Austravel,Australia,Travellers network. Tecsun guide 2026
+14662,USB,Civil and Outback,VKE-237,Australia,Outback safety network. Tecsun guide 2026
+14977,USB,Civil and Outback,VKS-737 Ch4,"Australia (QLD bases Cairns, Charters Towers, Charleville, Mt Isa)",4WD network
+15890.5,USB,Civil and Outback,AXD-888,Australia,HF Touring Club. Tecsun guide 2026
+15972,USB,Civil and Outback,VKE-237,Australia,Outback safety network. Tecsun guide 2026
+17463,USB,Civil and Outback,VMD-750 Austravel,Australia,Travellers network. Tecsun guide 2026
+2020,USB,Emergency and Safety,RFDS Cairns,Cairns QLD,"Royal Flying Doctor [listing 2003-05, verify]"
+2020,USB,Emergency and Safety,RFDS Charleville,Charleville QLD,"Royal Flying Doctor [listing 2003-05, verify]"
+2020,USB,Emergency and Safety,RFDS Mt Isa,Mount Isa QLD,"Royal Flying Doctor [listing 2003-05, verify]"
+2182,USB,Emergency and Safety,Distress,International marine,Distress and calling voice [standard international]
+2187.5,USB,Emergency and Safety,GMDSS DSC,International marine,Digital selective calling (data tones) [standard international]
+2260,USB,Emergency and Safety,RFDS Cairns,Cairns QLD,"Royal Flying Doctor [listing 2003-05, verify]"
+2792,USB,Emergency and Safety,RFDS Derby,Derby WA,Royal Flying Doctor. Tecsun guide 2026
+3023,USB,Emergency and Safety,SAR,International aviation,Search and rescue on-scene [standard international]
+3600,LSB,Emergency and Safety,WICEN / IARU R3,VK and Region 3,Amateur emergency. WIA band plan 2026
+3610,LSB,Emergency and Safety,WICEN / IARU R3,VK and Region 3,Amateur emergency. WIA band plan 2026
+4010,USB,Emergency and Safety,RFDS Meekatharra,Meekatharra WA,Royal Flying Doctor. Tecsun guide 2026
+4030,USB,Emergency and Safety,RFDS Port Hedland,Port Hedland WA,Royal Flying Doctor. Tecsun guide 2026
+4045,USB,Emergency and Safety,RFDS Carnarvon,Carnarvon WA,Royal Flying Doctor. Tecsun guide 2026
+4125,USB,Emergency and Safety,Distress,International marine,Distress and calling voice. Official MSQ list
+4207.5,USB,Emergency and Safety,GMDSS DSC,International marine,Digital selective calling (data tones) [standard international]
+4980,USB,Emergency and Safety,RFDS Charleville,Charleville QLD,"Royal Flying Doctor [listing 2003-05, verify]"
+5110,USB,Emergency and Safety,RFDS Mt Isa,Mount Isa QLD,"Royal Flying Doctor [listing 2003-05, verify]"
+5145,USB,Emergency and Safety,RFDS Cairns,Cairns QLD,"Royal Flying Doctor [listing 2003-05, verify]"
+5300,USB,Emergency and Safety,RFDS Derby,Derby WA,Royal Flying Doctor. Tecsun guide 2026
+5680,USB,Emergency and Safety,SAR,International aviation,Search and rescue on-scene [standard international]
+6215,USB,Emergency and Safety,Distress,International marine,Distress and calling voice. Official MSQ list
+6312,USB,Emergency and Safety,GMDSS DSC,International marine,Digital selective calling (data tones) [standard international]
+6845,USB,Emergency and Safety,RFDS Charleville,Charleville QLD,"Royal Flying Doctor [listing 2003-05, verify]"
+6880,USB,Emergency and Safety,RFDS Meekatharra,Meekatharra WA,Royal Flying Doctor. Tecsun guide 2026
+6890,USB,Emergency and Safety,RFDS Carnarvon,Carnarvon WA,Royal Flying Doctor. Tecsun guide 2026
+6945,USB,Emergency and Safety,RFDS Derby,Derby WA,Royal Flying Doctor. Tecsun guide 2026
+6960,USB,Emergency and Safety,RFDS Port Hedland,Port Hedland WA,Royal Flying Doctor. Tecsun guide 2026
+6965,USB,Emergency and Safety,RFDS Mt Isa,Mount Isa QLD,"Royal Flying Doctor [listing 2003-05, verify]"
+7110,LSB,Emergency and Safety,WICEN / IARU R3,VK and Region 3,Amateur emergency. WIA band plan 2026
+7465,USB,Emergency and Safety,RFDS Cairns,Cairns QLD,"Royal Flying Doctor [listing 2003-05, verify]"
+8291,USB,Emergency and Safety,Distress,International marine,Distress and calling voice. Official MSQ list
+8414.5,USB,Emergency and Safety,GMDSS DSC,International marine,Digital selective calling (data tones) [standard international]
+12290,USB,Emergency and Safety,Distress,International marine,Distress and calling voice [standard international]
+12577,USB,Emergency and Safety,GMDSS DSC,International marine,Digital selective calling (data tones) [standard international]
+14300,USB,Emergency and Safety,WICEN / IARU R3,VK and Region 3,Amateur emergency. WIA band plan 2026
+16420,USB,Emergency and Safety,Distress,International marine,Distress and calling voice [standard international]
+16804.5,USB,Emergency and Safety,GMDSS DSC,International marine,Digital selective calling (data tones) [standard international]
+18160,USB,Emergency and Safety,WICEN / IARU R3,VK and Region 3,Amateur emergency. WIA band plan 2026
+21360,USB,Emergency and Safety,WICEN / IARU R3,VK and Region 3,Amateur emergency. WIA band plan 2026
+24950,USB,Emergency and Safety,WICEN / IARU R3,VK and Region 3,Amateur emergency. WIA band plan 2026
+28450,USB,Emergency and Safety,WICEN / IARU R3,VK and Region 3,Amateur emergency. WIA band plan 2026
+2869,USB,HF ATC,San Francisco Radio,Pacific,"Central and west Pacific [hobby listing, verify]"
+2998,USB,HF ATC,San Francisco Radio,Pacific,"Central and west Pacific [hobby listing, verify]"
+3425,USB,HF ATC,Nadi Radio,Fiji,"Pacific island routes [hobby listing, verify]"
+3455,USB,HF ATC,San Francisco Radio,Pacific,"Central and west Pacific [hobby listing, verify]"
+3467,USB,HF ATC,Brisbane / Nadi / Auckland,South Pacific,"South Pacific air routes [hobby listing, verify]"
+3470,USB,HF ATC,Brisbane Radio,Australia,"Area route and Flightwatch [hobby listing, verify]"
+4666,USB,HF ATC,San Francisco Radio,Pacific,"Central and west Pacific [hobby listing, verify]"
+5481,USB,HF ATC,Tahiti Control,French Polynesia,"Tahiti FIR [hobby listing, verify]"
+5643,USB,HF ATC,Brisbane / Nadi / Auckland,South Pacific,"South Pacific air routes [hobby listing, verify]"
+5652,USB,HF ATC,San Francisco Radio,Pacific,"Central and west Pacific [hobby listing, verify]"
+6532,USB,HF ATC,San Francisco Radio,Pacific,"Central and west Pacific [hobby listing, verify]"
+6553,USB,HF ATC,Nadi Radio,Fiji,"Pacific island routes [hobby listing, verify]"
+6562,USB,HF ATC,Port Moresby,Papua New Guinea,"Air traffic [hobby listing, verify]"
+6565,USB,HF ATC,Brisbane Radio,Australia,"Area route and Flightwatch [hobby listing, verify]"
+8822,USB,HF ATC,Brisbane Radio,Australia,"Area route and Flightwatch [hobby listing, verify]"
+8846,USB,HF ATC,Nadi Radio,Fiji,"Pacific island routes [hobby listing, verify]"
+8867,USB,HF ATC,Brisbane / Nadi / Auckland,South Pacific,"South Pacific air routes [hobby listing, verify]"
+8870,USB,HF ATC,San Francisco Radio,Pacific,"Central and west Pacific [hobby listing, verify]"
+8873,USB,HF ATC,Tahiti Control,French Polynesia,"Tahiti FIR [hobby listing, verify]"
+8879,USB,HF ATC,Brisbane Radio,Australia,"Area route and Flightwatch [hobby listing, verify]"
+8903,USB,HF ATC,San Francisco Radio,Pacific,"Central and west Pacific [hobby listing, verify]"
+8951,USB,HF ATC,Tokyo Radio,North west Pacific,"North west Pacific routes [hobby listing, verify]"
+11279,USB,HF ATC,Tahiti Control,French Polynesia,"Tahiti FIR [hobby listing, verify]"
+11312,USB,HF ATC,Tahiti Control,French Polynesia,"Tahiti FIR [hobby listing, verify]"
+11339,USB,HF ATC,Nadi Radio,Fiji,"Pacific island routes [hobby listing, verify]"
+11384,USB,HF ATC,San Francisco Radio,Pacific,"Central and west Pacific [hobby listing, verify]"
+11396,USB,HF ATC,Brisbane Radio,Australia,"Area route and Flightwatch [hobby listing, verify]"
+13261,USB,HF ATC,Brisbane / Nadi / Auckland,South Pacific,"South Pacific air routes [hobby listing, verify]"
+13273,USB,HF ATC,Tokyo Radio,North west Pacific,"North west Pacific routes [hobby listing, verify]"
+13300,USB,HF ATC,San Francisco Radio,Pacific,"Central and west Pacific [hobby listing, verify]"
+13306,USB,HF ATC,Brisbane Radio,Australia,"Area route and Flightwatch [hobby listing, verify]"
+13318,USB,HF ATC,Brisbane Radio,Australia,"Area route and Flightwatch [hobby listing, verify]"
+17904,USB,HF ATC,Brisbane / Nadi / Auckland,South Pacific,"South Pacific air routes [hobby listing, verify]"
+17907,USB,HF ATC,Brisbane Radio,Australia,"Area route and Flightwatch [hobby listing, verify]"
+17961,USB,HF ATC,Brisbane Radio,Australia,"Area route and Flightwatch [hobby listing, verify]"
+21985,USB,HF ATC,San Francisco Radio,Pacific,"Central and west Pacific [hobby listing, verify]"
+2524,USB,Marine,Intership,Australia,"Ship to ship working, check licence plan [hobby listing, verify]"
+4146,USB,Marine,Intership,Australia,"Ship to ship working, check licence plan [hobby listing, verify]"
+4149,USB,Marine,Intership,Australia,"Ship to ship working, check licence plan [hobby listing, verify]"
+4417,USB,Marine,Far North Radio,NZ / Fiji / Vanuatu,"Cruising yacht net (Noonsite list, may be inactive)"
+6224,USB,Marine,Intership,Australia,"Ship to ship working, check licence plan [hobby listing, verify]"
+6516,USB,Marine,Far North Radio,NZ / Fiji / Vanuatu,"Cruising yacht net (Noonsite list, may be inactive)"
+8188,USB,Marine,Vanuatu Net,Vanuatu,Cruising net 2030 UTC in season (Noonsite list)
+8230,USB,Marine,Vanuatu Net,Vanuatu,Cruising net 2030 UTC in season (Noonsite list)
+8294,USB,Marine,Intership,Australia,"Ship to ship working, check licence plan [hobby listing, verify]"
+8297,USB,Marine,Intership,Australia,"Ship to ship working, check licence plan [hobby listing, verify]"
+8297,USB,Marine,Gulf Harbour Radio,New Zealand,Yacht net May-Nov 1915 UTC (Noonsite list)
+8752,USB,Marine,Gulf Harbour Radio,New Zealand,Yacht net May-Nov 1915 UTC (Noonsite list)
+8779,USB,Marine,Gulf Harbour Radio,New Zealand,Yacht net May-Nov 1915 UTC (Noonsite list)
+3032,USB,Military,RAAF Air Ops,Townsville / Darwin / Richmond / Pearce,"Also RNZAF Whenuapai [hobby listing, verify]"
+4724,USB,Military,HFGCS,Guam / Hawaii / Japan,US Air Force global primary
+4742,USB,Military,USAF Flight Watch,Global,"Weather for aircrew [hobby listing, verify]"
+6739,USB,Military,HFGCS discrete,Global,"US Air Force other channels [hobby listing, verify]"
+8992,USB,Military,HFGCS,Guam / Hawaii / Japan,US Air Force global primary
+11175,USB,Military,HFGCS,Guam / Hawaii / Japan,US Air Force global primary
+11220,USB,Military,HFGCS discrete,Global,"US Air Force other channels [hobby listing, verify]"
+11232,USB,Military,Canadian Forces,Global,Military aviation
+11244,USB,Military,HFGCS discrete,Global,"US Air Force other channels [hobby listing, verify]"
+11271,USB,Military,HFGCS discrete,Global,"US Air Force other channels [hobby listing, verify]"
+13200,USB,Military,HFGCS discrete,Global,"US Air Force other channels [hobby listing, verify]"
+13927,USB,Military,US MARS,Global,Military auxiliary radio
+15016,USB,Military,HFGCS,Guam / Hawaii / Japan,US Air Force global primary
+2056,USB,Weather and Time,VMW Weather,Wiluna WA,"BoM west and Gulf waters, night set"
+2201,USB,Weather and Time,VMC Weather,Charleville QLD,"BoM marine forecasts, night set"
+2500,AM,Weather and Time,WWV / WWVH,USA / Hawaii,Time signal [standard international]
+2500,AM,Weather and Time,BPM,China,Time signal [standard international]
+3330,USB,Weather and Time,CHU,Canada,Time signal [standard international]
+4149,USB,Weather and Time,VMW Weather,Wiluna WA,"BoM west and Gulf waters, day set"
+4426,USB,Weather and Time,VMC Weather,Charleville QLD,"BoM marine forecasts, day set. QLD 0730 EST then 4-hourly"
+5000,AM,Weather and Time,WWV / WWVH,USA / Hawaii,Time signal [standard international]
+5000,AM,Weather and Time,BPM,China,Time signal [standard international]
+6230,USB,Weather and Time,VMW Weather,Wiluna WA,"BoM west and Gulf waters, night set"
+6507,USB,Weather and Time,VMC Weather,Charleville QLD,"BoM marine forecasts, night set"
+7850,USB,Weather and Time,CHU,Canada,Time signal [standard international]
+8113,USB,Weather and Time,VMW Weather,Wiluna WA,"BoM west and Gulf waters, day set"
+8176,USB,Weather and Time,VMC Weather,Charleville QLD,"BoM marine forecasts, day set. QLD 0730 EST then 4-hourly"
+10000,AM,Weather and Time,WWV / WWVH,USA / Hawaii,Time signal [standard international]
+10000,AM,Weather and Time,BPM,China,Time signal [standard international]
+12362,USB,Weather and Time,VMW Weather,Wiluna WA,"BoM west and Gulf waters, day set"
+12365,USB,Weather and Time,VMC Weather,Charleville QLD,"BoM marine forecasts, day set. QLD 0730 EST then 4-hourly"
+14670,USB,Weather and Time,CHU,Canada,Time signal [standard international]
+15000,AM,Weather and Time,WWV / WWVH,USA / Hawaii,Time signal [standard international]
+15000,AM,Weather and Time,BPM,China,Time signal [standard international]
+16528,USB,Weather and Time,VMW Weather,Wiluna WA,"BoM west and Gulf waters, day set"
+16546,USB,Weather and Time,VMC Weather,Charleville QLD,"BoM marine forecasts, day set. QLD 0730 EST then 4-hourly"
+20000,AM,Weather and Time,WWV / WWVH,USA / Hawaii,Time signal [standard international]
