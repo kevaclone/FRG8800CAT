@@ -1,7 +1,9 @@
 # FRG-8800 CAT Controller
 
 Compact Windows app for CAT control of the Yaesu FRG-8800 receiver over a USB/FTDI interface.
-Freqs in the memory file are for Queensland Australia and Western Pacific Region. You can add/delete or edit them to suite your location
+
+Freqs in the memory file are for Queensland Australia and Western Pacific Region. 
+You can add/delete/edit them to suite your location via the software or in Excel or other CSV software of your choice
 
 
 ## Build (once)
