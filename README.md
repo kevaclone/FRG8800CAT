@@ -3,7 +3,8 @@
 Compact Windows app for CAT control of the Yaesu FRG-8800 receiver over a USB/FTDI interface.
 
 Freqs in the memory file are for Queensland Australia and Western Pacific Region. 
-You can add/delete/edit/Import/Export them to suite your location via the software or in Excel or other CSV software of your choice
+You can add/delete/edit/Import/Export them to suite your location
+Either via this software or in Excel or other CSV software of your choice
 
 
 ## Build (once)
